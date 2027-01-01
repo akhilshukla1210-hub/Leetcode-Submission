@@ -5,4 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/akhilshukla1210-hub/Leetcode-Submission/tree/master/1844-replace-all-digits-with-characters) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/akhilshukla1210-hub/Leetcode-Submission/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/akhilshukla1210-hub/Leetcode-Submission/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
